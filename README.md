@@ -19,9 +19,7 @@
 
 ## Getting started
 
-Download the [Windows x64 Setup for v1.0.2](https://github.com/ghmod276/Raid_Daily_Workflow-/releases/download/v1.0.2/RaidDailyWorkflow-1.0.2-Setup.exe) from [GitHub Releases](https://github.com/ghmod276/Raid_Daily_Workflow-/releases) and follow the installer. RAID: Shadow Legends must be installed separately.
-
-The installer and app are unsigned, so Windows may show a security warning. The public update flow was tested from v1.0.0 through v1.0.1 and v1.0.2 in an isolated install under the same Windows user profile. A clean-profile or virtual-machine install has not yet been verified. See the [v1.0.2 SHA-256 checksums](https://github.com/ghmod276/Raid_Daily_Workflow-/releases/download/v1.0.2/SHA256SUMS-1.0.2.txt).
+Download the [Windows x64 Setup for v1.0.2](https://github.com/ghmod276/Raid_Daily_Workflow-/releases/download/v1.0.2/RaidDailyWorkflow-1.0.2-Setup.exe) from [GitHub Releases](https://github.com/ghmod276/Raid_Daily_Workflow-/releases) and follow the installer. RAID: Shadow Legends must be installed separately. You can verify the download with the [v1.0.2 SHA-256 checksums](https://github.com/ghmod276/Raid_Daily_Workflow-/releases/download/v1.0.2/SHA256SUMS-1.0.2.txt).
 
 ## Account and service considerations
 
