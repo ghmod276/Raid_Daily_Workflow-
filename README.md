@@ -2,10 +2,14 @@
 
 <p align="center">Simplify your daily RAID: Shadow Legends activities with a dedicated Windows desktop companion.</p>
 
+<p align="center">It automates repetitive RAID tasks, including daily quests and one-run spending of all available Classic Arena and Tag Team Arena tokens and Iron Twins keys. It also includes automated food farming and 2★–5★ food champion production. The goal is to save time and reduce repetitive clicking.</p>
+
 <p align="center"><a href="https://github.com/ghmod276/Raid_Daily_Workflow-/releases"><img src="assets/download.svg" alt="Latest release" width="230"></a></p>
 <p align="center">Windows x64 · Native desktop application</p>
 
 <p align="center"><a href="assets/daily-home.png"><img src="assets/daily-home.png" alt="Daily Home" width="24%"></a> <a href="assets/game-modes.png"><img src="assets/game-modes.png" alt="Game Modes" width="24%"></a> <a href="assets/farm-food.png"><img src="assets/farm-food.png" alt="Farm Food" width="24%"></a> <a href="assets/appearance.png"><img src="assets/appearance.png" alt="Appearance" width="24%"></a></p>
+
+<p align="center"><a href="assets/farm-food-help.png"><img src="assets/farm-food-help.png" alt="Farm Food workflow details" width="46%"></a> <a href="assets/iron-twins.png"><img src="assets/iron-twins.png" alt="Iron Twins stage selection and run progress" width="46%"></a></p>
 
 <p align="center"><em>Screenshots use synthetic demo account and resource values. The Farm Food champion shown is illustrative.</em></p>
 
